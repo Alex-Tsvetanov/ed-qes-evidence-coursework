@@ -84,8 +84,11 @@
   labelsep=0.2cm, itemsep=0.1em, parsep=0pt, topsep=0.2em}
 \usepackage{textcomp}
 \usepackage{xurl}
-\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks=true, linkcolor=black, citecolor=black, urlcolor=blue!55!black]{hyperref}
 \urlstyle{same}
+% Пренасяме URL само на разделители (/, -, _, ., ?, &, =), без да цепим думи или https://.
+\useOriginalUrlSetting
+\def\UrlBigBreaks{\do\/\do\-\do\_}
 \hypersetup{
   pdftitle={Квалифицираният електронен подпис като доказателство: оспорване и доказателствена тежест в гражданския процес},
   pdfauthor={Алекс Иванов Цветанов},
